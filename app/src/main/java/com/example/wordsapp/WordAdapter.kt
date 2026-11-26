@@ -49,7 +49,7 @@ class WordAdapter(private val letterId: String, context: Context) :
             // Returns the first n items as a [List]
             .take(5)
             // Returns a sorted version of that [List]
-            .sorted()
+            .sortedDescending()
     }
 
     class WordViewHolder(val view: View) : RecyclerView.ViewHolder(view) {
